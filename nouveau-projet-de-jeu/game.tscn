@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://djm0piq6l8cug"]
 
 [ext_resource type="PackedScene" uid="uid://swtwxryg5el2" path="res://map.tscn" id="1_80nbo"]
-[ext_resource type="PackedScene" uid="uid://bog7lcudyt5uf" path="res://node_2d.tscn" id="2_e2o6t"]
+[ext_resource type="PackedScene" uid="uid://bog7lcudyt5uf" path="res://player.tscn" id="2_e2o6t"]
+[ext_resource type="PackedScene" uid="uid://bg657hnwkoyfl" path="res://area_2d.tscn" id="3_feb5d"]
 
 [node name="TileMap" unique_id=1273593355 instance=ExtResource("1_80nbo")]
 
@@ -10,3 +11,6 @@ position = Vector2(342, -16)
 
 [node name="Camera2D" type="Camera2D" parent="." index="2" unique_id=1185516854]
 position = Vector2(407, -277)
+
+[node name="Area2D" parent="." index="3" unique_id=720430121 instance=ExtResource("3_feb5d")]
+position = Vector2(399, 38)
