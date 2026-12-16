@@ -11,8 +11,13 @@ config_version=5
 [application]
 
 config/name="game-123"
+run/main_scene="uid://djm0piq6l8cug"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+NewAutoloadScript="*uid://ykmnyphw05tl"
 
 [display]
 

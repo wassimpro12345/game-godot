@@ -1,11 +1,19 @@
 [gd_scene format=3 uid="uid://bog7lcudyt5uf"]
 
 [ext_resource type="Script" uid="uid://k5ngoy47jego" path="res://node_2d.gd" id="1_0e48y"]
-[ext_resource type="Texture2D" uid="uid://dyf2tlsdgaykh" path="res://icon.svg" id="2_epypp"]
+[ext_resource type="Texture2D" uid="uid://85barm1cb3o2" path="res://new folder/Untitled 12-16-2026 04-52-03.png" id="1_wtcfe"]
 
-[node name="Node2D" type="Node2D" unique_id=767284459]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0e48y"]
+size = Vector2(32, 32)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=92736866]
 script = ExtResource("1_0e48y")
 
-[node name="Icon" type="Sprite2D" parent="." unique_id=1300548988]
-position = Vector2(319, 226)
-texture = ExtResource("2_epypp")
+[node name="player1" type="Sprite2D" parent="." unique_id=1383054596]
+texture_filter = 1
+position = Vector2(0, -1)
+texture = ExtResource("1_wtcfe")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1255914051]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_0e48y")
