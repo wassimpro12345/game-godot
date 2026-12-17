@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://swtwxryg5el2"]
 
 [ext_resource type="Texture2D" uid="uid://c16udrwh6u7uu" path="res://new folder/Untitled 12-16-2026 04-56-17.png" id="1_c7s6e"]
+[ext_resource type="Texture2D" uid="uid://x4kvyq3wb6g5" path="res://new folder/Untitled 12-17-2026 10-56-06.png" id="2_wijl4"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wijl4"]
 texture = ExtResource("1_c7s6e")
@@ -13,9 +14,21 @@ texture = ExtResource("1_c7s6e")
 1:1/0 = 0
 1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_feb5d"]
+texture = ExtResource("2_wijl4")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
 [sub_resource type="TileSet" id="TileSet_i2007"]
 physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_wijl4")
+sources/1 = SubResource("TileSetAtlasSource_feb5d")
 
 [node name="TileMap" type="TileMap" unique_id=1273593355]
 tile_set = SubResource("TileSet_i2007")
