@@ -15,4 +15,4 @@ position = Vector2(0, 1)
 zoom = Vector2(2, 2)
 
 [node name="Area2D" parent="." index="2" unique_id=720430121 instance=ExtResource("3_feb5d")]
-position = Vector2(1218, 189)
+position = Vector2(1234, 210)
