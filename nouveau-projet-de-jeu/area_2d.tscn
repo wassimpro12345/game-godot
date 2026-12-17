@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://cbjb8avyld2jc" path="res://area_2d.gd" id="1_gf172"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dl81w"]
-size = Vector2(1236, 21.5)
+size = Vector2(4640, 60)
 
 [node name="Area2D" type="Area2D" unique_id=720430121]
 script = ExtResource("1_gf172")

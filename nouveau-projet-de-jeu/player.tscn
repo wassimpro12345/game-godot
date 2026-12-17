@@ -17,3 +17,6 @@ texture = ExtResource("1_wtcfe")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1255914051]
 position = Vector2(0, -1)
 shape = SubResource("RectangleShape2D_0e48y")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=86859189]
+zoom = Vector2(2, 2)
