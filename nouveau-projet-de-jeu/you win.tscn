@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://bwk40bl0v0vap"]
 
+[ext_resource type="Script" uid="uid://dopqi5ljx1y6f" path="res://you_win.gd" id="1_5vmup"]
 [ext_resource type="Texture2D" uid="uid://dc7mghtrffu0w" path="res://new folder/Untitled 12-19-2026 01-03-18.png" id="1_217xj"]
 
 [node name="Control" type="Control" unique_id=1031487261]
@@ -9,6 +10,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_5vmup")
 
 [node name="win screen" type="Sprite2D" parent="." unique_id=257257353]
 texture_filter = 1
