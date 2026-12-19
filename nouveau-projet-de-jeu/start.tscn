@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://c5wia8ipq131w"]
 
 [ext_resource type="Script" uid="uid://cx6p1el3t5anp" path="res://button.gd" id="1_ots34"]
+[ext_resource type="Texture2D" uid="uid://c8345boa5guv2" path="res://new folder/Untitled 12-18-2026 02-53-31.png" id="1_y5hus"]
+[ext_resource type="Texture2D" uid="uid://bgpmwcaa4qa70" path="res://new folder/Untitled 12-19-2026 02-53-31.png" id="2_oiuna"]
+[ext_resource type="Script" uid="uid://de1bjblh1gnvj" path="res://exit.gd" id="2_qn1rc"]
 
 [node name="Control" type="Control" unique_id=1446045050]
 layout_mode = 3
@@ -10,15 +13,32 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Button" type="Button" parent="." unique_id=1870429254]
-layout_mode = 0
-offset_right = 41.0
-offset_bottom = 31.0
-text = "play"
+[node name="Camera2D" type="Camera2D" parent="." unique_id=634965479]
+zoom = Vector2(3, 3)
+
+[node name="Button" type="TextureButton" parent="." unique_id=65447164]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -32.0
+offset_right = -1120.0
+offset_bottom = -616.0
+grow_horizontal = 2
+grow_vertical = 2
+texture_normal = ExtResource("1_y5hus")
+texture_hover = ExtResource("2_oiuna")
 script = ExtResource("1_ots34")
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=634965479]
-position = Vector2(21, 14)
-zoom = Vector2(10, 10)
+[node name="Button2" type="TextureButton" parent="." unique_id=790290835]
+texture_filter = 1
+layout_mode = 0
+offset_left = -48.0
+offset_top = 58.0
+offset_right = 48.0
+offset_bottom = 90.0
+script = ExtResource("2_qn1rc")
 
 [connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
+[connection signal="pressed" from="Button2" to="Button2" method="_on_pressed"]
