@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://c5wia8ipq131w"]
 
+[ext_resource type="Script" uid="uid://cx6p1el3t5anp" path="res://button.gd" id="1_ots34"]
 [ext_resource type="Texture2D" uid="uid://c8345boa5guv2" path="res://new folder/Untitled 12-18-2026 02-53-31.png" id="1_y5hus"]
 [ext_resource type="Texture2D" uid="uid://bgpmwcaa4qa70" path="res://new folder/Untitled 12-19-2026 02-53-31.png" id="2_oiuna"]
 [ext_resource type="Script" uid="uid://de1bjblh1gnvj" path="res://exit.gd" id="2_qn1rc"]
@@ -39,6 +40,7 @@ grow_horizontal = 2
 grow_vertical = 2
 texture_normal = ExtResource("1_y5hus")
 texture_hover = ExtResource("2_oiuna")
+script = ExtResource("1_ots34")
 
 [node name="Button2" type="TextureButton" parent="." unique_id=790290835]
 texture_filter = 1
