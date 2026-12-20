@@ -1,6 +1,7 @@
 
 extends CharacterBody2D
 
+var score = 0
 const speed = 300
 const jump = -400
 var gravity = ProjectSettings.get_setting("physics/2d/default_gravity")

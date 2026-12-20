@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://ca1d7jf5jeqk"]
+
+[ext_resource type="PackedScene" uid="uid://dvfd0euuuiioo" path="res://counter.tscn" id="1_0t63x"]
+[ext_resource type="Texture2D" uid="uid://btn6yoppekl72" path="res://new folder/Untitled 12-20-2026 09-45-42.png" id="2_v7riw"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_46256"]
+font_size = 32
+font_color = Color(0, 0, 0, 1)
+shadow_size = 0
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=439648511]
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1893472332]
+texture_filter = 1
+offset_right = 54.0
+offset_bottom = 45.0
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer" unique_id=1167758075]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("2_v7riw")
+stretch_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer" unique_id=2017228304]
+layout_mode = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = -15
+
+[node name="Label" parent="HBoxContainer/MarginContainer" unique_id=2098787014 instance=ExtResource("1_0t63x")]
+layout_mode = 2
+theme_override_constants/line_spacing = 3
+text = "1"
+label_settings = SubResource("LabelSettings_46256")

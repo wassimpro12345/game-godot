@@ -17,7 +17,7 @@ config/icon="res://icon.svg"
 
 [autoload]
 
-NewAutoloadScript="*uid://ykmnyphw05tl"
+global="*uid://ykmnyphw05tl"
 
 [display]
 

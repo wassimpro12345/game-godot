@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://boqq36pjrfl7y"]
+
+[ext_resource type="Script" uid="uid://bxtndpivksb7y" path="res://label.gd" id="1_t1x8i"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_onrkg"]
+font_size = 32
+font_color = Color(0, 0, 0, 1)
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=270107257]
+
+[node name="Label" type="Label" parent="." unique_id=1124266144]
+offset_left = 1.0
+offset_top = -1.0
+offset_right = 106.0
+offset_bottom = 44.0
+label_settings = SubResource("LabelSettings_onrkg")
+script = ExtResource("1_t1x8i")
