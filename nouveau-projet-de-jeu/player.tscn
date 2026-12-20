@@ -18,5 +18,8 @@ texture = ExtResource("1_wtcfe")
 position = Vector2(0, -0.5)
 shape = SubResource("RectangleShape2D_0e48y")
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=86859189]
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1856948241]
 zoom = Vector2(2, 2)
+process_callback = 0
+position_smoothing_enabled = true
+position_smoothing_speed = 10.0
