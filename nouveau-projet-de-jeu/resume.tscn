@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cknoc5x7baww2"]
+
+[ext_resource type="Script" uid="uid://lj1bvd0rmvbx" path="res://resume.gd" id="1_kgtcx"]
+
+[node name="Button" type="Button" unique_id=1655549549]
+offset_right = 40.0
+offset_bottom = 30.0
+script = ExtResource("1_kgtcx")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

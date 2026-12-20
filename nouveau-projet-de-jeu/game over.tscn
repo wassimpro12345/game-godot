@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://tpe1vmohg7hn"]
+
+[ext_resource type="Texture2D" uid="uid://dlc56eheveo46" path="res://new folder/Untitled 12-20-2026 03-53-02.png" id="1_6cxpi"]
+[ext_resource type="Script" uid="uid://bubqg5q3mdixr" path="res://game_over.gd" id="1_v7q4x"]
+
+[node name="Control" type="Control" unique_id=1376160521]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_v7q4x")
+
+[node name="game over" type="Sprite2D" parent="." unique_id=754576790]
+texture_filter = 1
+position = Vector2(338.49997, 190.00002)
+scale = Vector2(21.218748, 11.937501)
+texture = ExtResource("1_6cxpi")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1824283564]
+position = Vector2(340, 191)
+zoom = Vector2(1.7, 1.7)

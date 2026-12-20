@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://bqhx8bmcniedh"]
+
+[ext_resource type="Texture2D" uid="uid://cux7f8cf1o6gs" path="res://new folder/Untitled 12-20-2026 04-25-05.png" id="1_dhjvd"]
+[ext_resource type="Script" uid="uid://con07rhuvsoxy" path="res://lifes.gd" id="2_7wpul"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_4752g"]
+font_size = 32
+font_color = Color(0, 0, 0, 1)
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1151023518]
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1307959876]
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 40
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1748586930]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/HBoxContainer" unique_id=1620701394]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("1_dhjvd")
+stretch_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer" unique_id=1295106275]
+layout_mode = 2
+theme_override_constants/margin_top = -9
+
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/MarginContainer" unique_id=1862210711]
+layout_mode = 2
+text = "
+"
+label_settings = SubResource("LabelSettings_4752g")
+script = ExtResource("2_7wpul")

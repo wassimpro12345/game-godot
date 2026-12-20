@@ -10,23 +10,29 @@ shadow_size = 0
 
 [node name="CanvasLayer" type="CanvasLayer" unique_id=439648511]
 
-[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1893472332]
-texture_filter = 1
-offset_right = 54.0
-offset_bottom = 45.0
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=687136280]
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 5
 
-[node name="TextureRect" type="TextureRect" parent="HBoxContainer" unique_id=1167758075]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=1893472332]
+texture_filter = 1
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/HBoxContainer" unique_id=1167758075]
 texture_filter = 1
 layout_mode = 2
 texture = ExtResource("2_v7riw")
 stretch_mode = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer" unique_id=2017228304]
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer" unique_id=2017228304]
 layout_mode = 2
 theme_override_constants/margin_left = 0
 theme_override_constants/margin_top = -15
 
-[node name="Label" parent="HBoxContainer/MarginContainer" unique_id=2098787014 instance=ExtResource("1_0t63x")]
+[node name="Label" parent="MarginContainer/HBoxContainer/MarginContainer" unique_id=2098787014 instance=ExtResource("1_0t63x")]
 layout_mode = 2
 theme_override_constants/line_spacing = 3
 text = "1"

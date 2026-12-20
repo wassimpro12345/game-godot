@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dqk4xmk8j68tc"]
+
+[ext_resource type="Texture2D" uid="uid://cux7f8cf1o6gs" path="res://new folder/Untitled 12-20-2026 04-25-05.png" id="1_dhjvd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i5f0n"]
+size = Vector2(32, 29)
+
+[node name="Area2D" type="Area2D" unique_id=1324057909]
+
+[node name="life" type="Sprite2D" parent="." unique_id=1723612770]
+texture_filter = 1
+texture = ExtResource("1_dhjvd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1259913731]
+position = Vector2(0, 0.5)
+shape = SubResource("RectangleShape2D_i5f0n")
