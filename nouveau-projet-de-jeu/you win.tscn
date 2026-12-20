@@ -2,6 +2,12 @@
 
 [ext_resource type="Script" uid="uid://dopqi5ljx1y6f" path="res://you_win.gd" id="1_5vmup"]
 [ext_resource type="Texture2D" uid="uid://dc7mghtrffu0w" path="res://new folder/Untitled 12-19-2026 01-03-18.png" id="1_217xj"]
+[ext_resource type="Texture2D" uid="uid://btn6yoppekl72" path="res://new folder/Untitled 12-20-2026 09-45-42.png" id="3_kl6rm"]
+[ext_resource type="PackedScene" uid="uid://dvfd0euuuiioo" path="res://counter.tscn" id="4_xwbru"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_jv244"]
+font_size = 32
+shadow_size = 0
 
 [node name="Control" type="Control" unique_id=1031487261]
 layout_mode = 3
@@ -14,9 +20,33 @@ script = ExtResource("1_5vmup")
 
 [node name="win screen" type="Sprite2D" parent="." unique_id=257257353]
 texture_filter = 1
-position = Vector2(35, 23)
+position = Vector2(-7, -7)
 texture = ExtResource("1_217xj")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1872755117]
-position = Vector2(35, 22)
+position = Vector2(-7, -5)
 zoom = Vector2(36, 36)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1328075662]
+texture_filter = 1
+layout_mode = 0
+offset_right = 54.0
+offset_bottom = 36.0
+scale = Vector2(0.1, 0.1)
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer" unique_id=1428389536]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("3_kl6rm")
+stretch_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="HBoxContainer" unique_id=1080478060]
+layout_mode = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = -9
+
+[node name="Label" parent="HBoxContainer/MarginContainer" unique_id=2098787014 instance=ExtResource("4_xwbru")]
+layout_mode = 2
+theme_override_constants/line_spacing = 3
+text = "1"
+label_settings = SubResource("LabelSettings_jv244")

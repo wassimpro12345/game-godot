@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://dvfd0euuuiioo"]
+
+[ext_resource type="Script" uid="uid://bxtndpivksb7y" path="res://label.gd" id="1_wcxvy"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_53ewl"]
+font_size = 32
+
+[node name="Label" type="Label" unique_id=2098787014]
+offset_right = 114.0
+offset_bottom = 58.0
+label_settings = SubResource("LabelSettings_53ewl")
+script = ExtResource("1_wcxvy")

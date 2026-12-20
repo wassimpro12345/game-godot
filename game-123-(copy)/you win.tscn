@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://bwk40bl0v0vap"]
+
+[ext_resource type="Script" uid="uid://dopqi5ljx1y6f" path="res://you_win.gd" id="1_5vmup"]
+[ext_resource type="Texture2D" uid="uid://dc7mghtrffu0w" path="res://new folder/Untitled 12-19-2026 01-03-18.png" id="1_217xj"]
+[ext_resource type="Texture2D" uid="uid://btn6yoppekl72" path="res://new folder/Untitled 12-20-2026 09-45-42.png" id="3_kl6rm"]
+[ext_resource type="PackedScene" uid="uid://dvfd0euuuiioo" path="res://counter.tscn" id="4_xwbru"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_jv244"]
+font_size = 32
+shadow_size = 0
+
+[node name="Control" type="Control" unique_id=1031487261]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5vmup")
+
+[node name="win screen" type="Sprite2D" parent="." unique_id=257257353]
+texture_filter = 1
+position = Vector2(-8, -5)
+texture = ExtResource("1_217xj")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1872755117]
+position = Vector2(-8, -4)
+zoom = Vector2(36, 36)
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=208430771]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(0.1, 0.1)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=740234229]
+texture_filter = 1
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/HBoxContainer" unique_id=1788568491]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("3_kl6rm")
+stretch_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer" unique_id=1148574398]
+layout_mode = 2
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = -11
+
+[node name="Label" parent="MarginContainer/HBoxContainer/MarginContainer" unique_id=2098787014 instance=ExtResource("4_xwbru")]
+layout_mode = 2
+theme_override_constants/line_spacing = 3
+text = "1"
+label_settings = SubResource("LabelSettings_jv244")
