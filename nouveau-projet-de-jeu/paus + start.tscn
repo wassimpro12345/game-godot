@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://crn7j0nk42fdw"]
+
+[ext_resource type="PackedScene" uid="uid://ciyxp5v52d1ty" path="res://pause.tscn" id="1_mg2x4"]
+[ext_resource type="PackedScene" uid="uid://cknoc5x7baww2" path="res://resume.tscn" id="2_kxxpx"]
+
+[node name="pause + resume" type="CanvasLayer" unique_id=1052802813]
+
+[node name="TextureButton" parent="." unique_id=1554824693 instance=ExtResource("1_mg2x4")]
+offset_left = 513.0
+offset_top = 8.0
+offset_right = 545.0
+offset_bottom = 40.0
+
+[node name="TextureButton2" parent="." unique_id=1922510081 instance=ExtResource("2_kxxpx")]
+offset_left = 561.0
+offset_top = 8.0
+offset_right = 593.0
+offset_bottom = 40.0

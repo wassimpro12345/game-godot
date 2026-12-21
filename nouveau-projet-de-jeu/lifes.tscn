@@ -7,7 +7,7 @@
 font_size = 32
 font_color = Color(0, 0, 0, 1)
 
-[node name="CanvasLayer" type="CanvasLayer" unique_id=1151023518]
+[node name="life" type="CanvasLayer" unique_id=1151023518]
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=1307959876]
 offset_right = 40.0

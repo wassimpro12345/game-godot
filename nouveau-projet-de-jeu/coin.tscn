@@ -8,7 +8,7 @@ font_size = 32
 font_color = Color(0, 0, 0, 1)
 shadow_size = 0
 
-[node name="CanvasLayer" type="CanvasLayer" unique_id=439648511]
+[node name="score" type="CanvasLayer" unique_id=439648511]
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=687136280]
 offset_right = 40.0

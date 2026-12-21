@@ -4,7 +4,9 @@
 [ext_resource type="PackedScene" uid="uid://bg657hnwkoyfl" path="res://area_2d.tscn" id="2_xljjp"]
 [ext_resource type="PackedScene" uid="uid://ca1d7jf5jeqk" path="res://coin.tscn" id="3_mu6c3"]
 [ext_resource type="PackedScene" uid="uid://bog7lcudyt5uf" path="res://player.tscn" id="3_xljjp"]
+[ext_resource type="PackedScene" uid="uid://crn7j0nk42fdw" path="res://paus + start.tscn" id="4_46256"]
 [ext_resource type="PackedScene" uid="uid://c7radh4o50wy8" path="res://tre_2.tscn" id="4_xdth8"]
+[ext_resource type="PackedScene" uid="uid://bqhx8bmcniedh" path="res://lifes.tscn" id="5_f5bfu"]
 [ext_resource type="PackedScene" uid="uid://dps8xepuo2o0j" path="res://coine.tscn" id="5_vef27"]
 
 [node name="TileMap" unique_id=1273593355 instance=ExtResource("1_bkyvu")]
@@ -14,6 +16,10 @@ layer_0/tile_data = PackedInt32Array(0, 0, 0, 65536, 0, 1, 1, 65536, 0, 65537, 6
 position = Vector2(413, -17)
 
 [node name="CanvasLayer" parent="CharacterBody2D" index="3" unique_id=439648511 instance=ExtResource("3_mu6c3")]
+
+[node name="CanvasLayer2" parent="CharacterBody2D" index="4" unique_id=1052802813 instance=ExtResource("4_46256")]
+
+[node name="CanvasLayer3" parent="CharacterBody2D" index="5" unique_id=1151023518 instance=ExtResource("5_f5bfu")]
 
 [node name="Area2D" parent="." index="2" unique_id=720430121 instance=ExtResource("2_xljjp")]
 position = Vector2(408, 46)

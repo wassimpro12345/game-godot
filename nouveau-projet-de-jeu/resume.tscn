@@ -1,10 +1,15 @@
 [gd_scene format=3 uid="uid://cknoc5x7baww2"]
 
+[ext_resource type="Texture2D" uid="uid://cfxqtfehbhu2u" path="res://new folder/Untitled 12-21-2026 05-32-44.png" id="1_7dc1d"]
 [ext_resource type="Script" uid="uid://lj1bvd0rmvbx" path="res://resume.gd" id="1_kgtcx"]
 
-[node name="Button" type="Button" unique_id=1655549549]
-offset_right = 40.0
-offset_bottom = 30.0
+[node name="TextureButton" type="TextureButton" unique_id=1922510081]
+process_mode = 2
+texture_filter = 1
+offset_top = -233.0
+offset_right = 32.0
+offset_bottom = -201.0
+texture_normal = ExtResource("1_7dc1d")
 script = ExtResource("1_kgtcx")
 
 [connection signal="pressed" from="." to="." method="_on_pressed"]

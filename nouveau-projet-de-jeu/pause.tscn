@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://ciyxp5v52d1ty"]
 
-[ext_resource type="Texture2D" uid="uid://gji1fp0xpuwo" path="res://new folder/Untitled 12-20-2026 05-09-02.png" id="1_aq7p1"]
-[ext_resource type="Script" uid="uid://cxwsg24uia163" path="res://texture_button.gd" id="2_6eyaj"]
+[ext_resource type="Texture2D" uid="uid://cxrbhvbobw8xy" path="res://new folder/Untitled 12-20-2026 05-27-58.png" id="1_aq7p1"]
+[ext_resource type="Script" uid="uid://cxwsg24uia163" path="res://pause.gd" id="2_6eyaj"]
 
 [node name="TextureButton" type="TextureButton" unique_id=1554824693]
 texture_filter = 1
