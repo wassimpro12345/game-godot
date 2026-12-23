@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://b0t7vb74h14ls"]
+
+[ext_resource type="Script" uid="uid://cwg1scul0fc1l" path="res://frok.gd" id="1_4yema"]
+[ext_resource type="Texture2D" uid="uid://bydqwbr6c5ot0" path="res://new folder/Untitled 12-22-2026 07-29-46.png" id="2_kjpw7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ik5k7"]
+size = Vector2(10, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_eyvdb"]
+size = Vector2(26, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4yema"]
+size = Vector2(30, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kjpw7"]
+size = Vector2(22, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4l2rf"]
+size = Vector2(18, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kofer"]
+size = Vector2(14, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fue8o"]
+size = Vector2(6, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6hn5x"]
+size = Vector2(2, 4)
+
+[node name="Area2D" type="Area2D" unique_id=750072703]
+script = ExtResource("1_4yema")
+
+[node name="frok" type="Sprite2D" parent="." unique_id=925464675]
+texture_filter = 1
+texture = ExtResource("2_kjpw7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1000605318]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_ik5k7")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1738781445]
+position = Vector2(0, 10)
+shape = SubResource("RectangleShape2D_eyvdb")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=1918567555]
+position = Vector2(0, 14)
+shape = SubResource("RectangleShape2D_4yema")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="." unique_id=375542751]
+position = Vector2(0, 6)
+shape = SubResource("RectangleShape2D_kjpw7")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="." unique_id=131186473]
+position = Vector2(0, 2)
+shape = SubResource("RectangleShape2D_4l2rf")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="." unique_id=1514788168]
+position = Vector2(0, -2)
+shape = SubResource("RectangleShape2D_kofer")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="." unique_id=1595597749]
+position = Vector2(0, -10)
+shape = SubResource("RectangleShape2D_fue8o")
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="." unique_id=1698514053]
+position = Vector2(0, -14)
+shape = SubResource("RectangleShape2D_6hn5x")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

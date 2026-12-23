@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b32j2o1pf3xej"]
+
+[ext_resource type="Script" uid="uid://vdkhpbnroaif" path="res://diamond.gd" id="1_ljrss"]
+[ext_resource type="Texture2D" uid="uid://c4ghqyoilb2s0" path="res://new folder/Untitled 12-23-2026 02-10-03.png" id="1_p8xw3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ljrss"]
+size = Vector2(24.041634, 24.041634)
+
+[node name="Area2D" type="Area2D" unique_id=1810824366]
+script = ExtResource("1_ljrss")
+
+[node name="diamond" type="Sprite2D" parent="." unique_id=868809870]
+texture = ExtResource("1_p8xw3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=191172378]
+position = Vector2(-8.940697e-08, 7.748604e-07)
+rotation = 0.7853982
+scale = Vector2(0.9999999, 0.9999999)
+shape = SubResource("RectangleShape2D_ljrss")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

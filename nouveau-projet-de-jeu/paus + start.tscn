@@ -6,9 +6,9 @@
 [node name="pause + resume" type="CanvasLayer" unique_id=1052802813]
 
 [node name="TextureButton" parent="." unique_id=1554824693 instance=ExtResource("1_mg2x4")]
-offset_left = 513.0
+offset_left = 508.0
 offset_top = 8.0
-offset_right = 545.0
+offset_right = 540.0
 offset_bottom = 40.0
 
 [node name="TextureButton2" parent="." unique_id=1922510081 instance=ExtResource("2_kxxpx")]

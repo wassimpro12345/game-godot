@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://bq1k47uss4pk6"]
+
+[ext_resource type="Texture2D" uid="uid://c4ghqyoilb2s0" path="res://new folder/Untitled 12-23-2026 02-10-03.png" id="1_v6rcc"]
+[ext_resource type="Script" uid="uid://dxao4wwobxgng" path="res://diamon _count.gd" id="2_70qxs"]
+
+[node name="diamond" type="CanvasLayer" unique_id=1664556654]
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=72259868]
+offset_right = 137.0
+offset_bottom = 40.0
+theme_override_constants/margin_left = 525
+theme_override_constants/margin_top = 75
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=32821065]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/HBoxContainer" unique_id=375165393]
+layout_mode = 2
+texture = ExtResource("1_v6rcc")
+stretch_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HBoxContainer" unique_id=1229115192]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/HBoxContainer/MarginContainer" unique_id=2001936277]
+layout_mode = 2
+script = ExtResource("2_70qxs")

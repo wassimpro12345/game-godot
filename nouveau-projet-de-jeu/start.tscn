@@ -16,6 +16,10 @@ stacked_outline_count = 1
 font_size = 56
 font_color = Color(0.32156864, 0, 0, 1)
 
+[sub_resource type="LabelSettings" id="LabelSettings_3x3nl"]
+font_size = 8
+font_color = Color(0, 0, 0, 1)
+
 [node name="Control" type="Control" unique_id=1446045050]
 layout_mode = 3
 anchors_preset = 15
@@ -70,6 +74,15 @@ offset_right = 197.0
 offset_bottom = -9.0
 text = "Cube"
 label_settings = SubResource("LabelSettings_pob1m")
+
+[node name="version" type="Label" parent="." unique_id=1497388428]
+layout_mode = 0
+offset_left = 164.0
+offset_top = 96.0
+offset_right = 213.0
+offset_bottom = 119.0
+text = "v Beta"
+label_settings = SubResource("LabelSettings_3x3nl")
 
 [connection signal="pressed" from="Button" to="Button" method="_on_pressed"]
 [connection signal="pressed" from="Button2" to="Button2" method="_on_pressed"]

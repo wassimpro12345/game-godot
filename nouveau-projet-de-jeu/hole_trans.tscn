@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://b3oqdcyyf46ap"]
+
+[ext_resource type="Script" uid="uid://cgftijt3m8t0s" path="res://hole_trans.gd" id="1_dgqtk"]
+[ext_resource type="Texture2D" uid="uid://cbuayu6266sr3" path="res://new folder/Untitled 12-23-2026 12-11-44.png" id="1_va5cj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dgqtk"]
+size = Vector2(126, 32)
+
+[node name="hole_trans" type="Area2D" unique_id=1752646725]
+script = ExtResource("1_dgqtk")
+
+[node name="hole" type="Sprite2D" parent="." unique_id=462322951]
+texture_filter = 1
+texture = ExtResource("1_va5cj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=286896956]
+position = Vector2(0, -2)
+shape = SubResource("RectangleShape2D_dgqtk")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
