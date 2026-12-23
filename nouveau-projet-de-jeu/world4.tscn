@@ -33,7 +33,7 @@ collision_layer = 1
 
 [node name="CharacterBody2D" parent="." index="4" unique_id=92736866 instance=ExtResource("3_wnioq")]
 z_index = 1
-position = Vector2(4904, -121)
+position = Vector2(67, -15)
 
 [node name="score" parent="CharacterBody2D" index="3" unique_id=439648511 instance=ExtResource("4_m2b6n")]
 
@@ -42,7 +42,7 @@ position = Vector2(4904, -121)
 [node name="pause + resume" parent="CharacterBody2D" index="5" unique_id=1052802813 instance=ExtResource("6_hcgii")]
 
 [node name="spawner" type="Marker2D" parent="." index="5" unique_id=1094727501]
-position = Vector2(118, -194)
+position = Vector2(67, -15)
 script = ExtResource("4_i4y8s")
 
 [node name="Area2D" parent="." index="6" unique_id=750072703 instance=ExtResource("5_s2gog")]

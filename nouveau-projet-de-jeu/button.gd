@@ -8,4 +8,4 @@ extends TextureButton
 
 
 func _on_pressed():
-	get_tree().change_scene_to_file("res://world1.tscn")
+	get_tree().change_scene_to_file("res://chapters.tscn")
