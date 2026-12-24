@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://swtwxryg5el2" path="res://map.tscn" id="1_bkyvu"]
 [ext_resource type="PackedScene" uid="uid://bg657hnwkoyfl" path="res://area_2d.tscn" id="2_xljjp"]
+[ext_resource type="PackedScene" uid="uid://bs7gcp1mhnonq" path="res://pause screen.tscn" id="3_mf6h1"]
 [ext_resource type="PackedScene" uid="uid://ca1d7jf5jeqk" path="res://coin.tscn" id="3_mu6c3"]
 [ext_resource type="PackedScene" uid="uid://bog7lcudyt5uf" path="res://player.tscn" id="3_xljjp"]
 [ext_resource type="PackedScene" uid="uid://crn7j0nk42fdw" path="res://paus + start.tscn" id="4_46256"]
@@ -16,11 +17,18 @@ layer_0/tile_data = PackedInt32Array(0, 0, 0, 65536, 0, 1, 1, 65536, 0, 65537, 6
 [node name="CharacterBody2D" parent="." index="1" unique_id=92736866 instance=ExtResource("3_xljjp")]
 position = Vector2(413, -15)
 
-[node name="CanvasLayer" parent="CharacterBody2D" index="3" unique_id=439648511 instance=ExtResource("3_mu6c3")]
+[node name="Control" parent="CharacterBody2D" index="3" unique_id=2024575635 instance=ExtResource("3_mf6h1")]
+z_index = 2
+offset_left = -285.0
+offset_top = -285.0
+offset_right = 289.0
+offset_bottom = 161.0
 
-[node name="CanvasLayer2" parent="CharacterBody2D" index="4" unique_id=1052802813 instance=ExtResource("4_46256")]
+[node name="CanvasLayer" parent="CharacterBody2D" index="4" unique_id=439648511 instance=ExtResource("3_mu6c3")]
 
-[node name="CanvasLayer3" parent="CharacterBody2D" index="5" unique_id=1151023518 instance=ExtResource("5_f5bfu")]
+[node name="CanvasLayer2" parent="CharacterBody2D" index="5" unique_id=1052802813 instance=ExtResource("4_46256")]
+
+[node name="CanvasLayer3" parent="CharacterBody2D" index="6" unique_id=1151023518 instance=ExtResource("5_f5bfu")]
 
 [node name="Area2D" parent="." index="2" unique_id=720430121 instance=ExtResource("2_xljjp")]
 position = Vector2(408, 46)

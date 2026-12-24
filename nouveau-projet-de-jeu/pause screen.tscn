@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://bs7gcp1mhnonq"]
+
+[ext_resource type="Script" uid="uid://co57uchhqnc5q" path="res://pause_screen.gd" id="1_oyi4k"]
+[ext_resource type="Texture2D" uid="uid://djf27rinkxtaf" path="res://new folder/Untitled 12-24-2026 02-02-28.png" id="1_q5cbp"]
+[ext_resource type="Texture2D" uid="uid://xbwgqah1xdoq" path="res://new folder/Untitled 12-24-2026 02-02-26.png" id="2_oyi4k"]
+[ext_resource type="Texture2D" uid="uid://cnk6sc5ecodoy" path="res://new folder/Untitled 12-24-2026 02-02-27.png" id="3_jo8om"]
+[ext_resource type="Texture2D" uid="uid://owvnc4i348h0" path="res://new folder/Untitled 12-19-2026 05-54-27.png" id="4_32fcf"]
+[ext_resource type="Texture2D" uid="uid://tmsfm8begukw" path="res://new folder/Untitled 12-19-2026 05-54-24.png" id="5_lg332"]
+[ext_resource type="Texture2D" uid="uid://rm4vpbayex4v" path="res://new folder/Untitled 12-18-2026 05-54-27.png" id="6_a5oix"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_mnn1f"]
+font_size = 32
+font_color = Color(0, 0, 0, 1)
+
+[node name="Control" type="Control" unique_id=2024575635]
+process_mode = 2
+layout_mode = 3
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 649.0
+grow_horizontal = 2
+size_flags_vertical = 4
+script = ExtResource("1_oyi4k")
+
+[node name="Label" type="Label" parent="." unique_id=158777877]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -50.0
+offset_top = 193.0
+offset_right = 50.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "PAUSE"
+label_settings = SubResource("LabelSettings_mnn1f")
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1353874569]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -61.0
+offset_top = 247.0
+offset_right = -29.0
+offset_bottom = 164.66675
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(4, 3)
+texture_normal = ExtResource("1_q5cbp")
+texture_pressed = ExtResource("2_oyi4k")
+texture_hover = ExtResource("3_jo8om")
+
+[node name="TextureButton2" type="TextureButton" parent="." unique_id=1305023295]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -54.0
+offset_top = 343.0
+offset_right = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(2, 1)
+texture_normal = ExtResource("4_32fcf")
+texture_pressed = ExtResource("5_lg332")
+texture_hover = ExtResource("6_a5oix")
+
+[connection signal="pressed" from="TextureButton" to="." method="_on_texture_button_pressed"]
+[connection signal="pressed" from="TextureButton2" to="." method="_on_texture_button_2_pressed"]

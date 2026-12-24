@@ -10,10 +10,13 @@ config_version=5
 
 [application]
 
-config/name="game-123"
+config/name="RED Cube Adventure"
+config/description="my first project on godot
+next will be better
+"
 run/main_scene="uid://c5wia8ipq131w"
 config/features=PackedStringArray("4.8", "Forward Plus")
-config/icon="res://icon.svg"
+config/icon="uid://85barm1cb3o2"
 
 [autoload]
 

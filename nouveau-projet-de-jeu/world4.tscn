@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bog7lcudyt5uf" path="res://player.tscn" id="3_wnioq"]
 [ext_resource type="Script" uid="uid://dp8geyhga85bb" path="res://spawner.gd" id="4_i4y8s"]
 [ext_resource type="PackedScene" uid="uid://ca1d7jf5jeqk" path="res://coin.tscn" id="4_m2b6n"]
+[ext_resource type="PackedScene" uid="uid://bs7gcp1mhnonq" path="res://pause screen.tscn" id="4_neke2"]
 [ext_resource type="PackedScene" uid="uid://b0t7vb74h14ls" path="res://frok.tscn" id="5_s2gog"]
 [ext_resource type="PackedScene" uid="uid://bqhx8bmcniedh" path="res://lifes.tscn" id="5_t0wxm"]
 [ext_resource type="PackedScene" uid="uid://dps8xepuo2o0j" path="res://coine.tscn" id="6_551ur"]
@@ -35,11 +36,18 @@ collision_layer = 1
 z_index = 1
 position = Vector2(67, -15)
 
-[node name="score" parent="CharacterBody2D" index="3" unique_id=439648511 instance=ExtResource("4_m2b6n")]
+[node name="Control" parent="CharacterBody2D" index="3" unique_id=2024575635 instance=ExtResource("4_neke2")]
+z_index = 2
+offset_left = -285.0
+offset_top = -285.0
+offset_right = 289.0
+offset_bottom = 161.0
 
-[node name="life" parent="CharacterBody2D" index="4" unique_id=1151023518 instance=ExtResource("5_t0wxm")]
+[node name="score" parent="CharacterBody2D" index="4" unique_id=439648511 instance=ExtResource("4_m2b6n")]
 
-[node name="pause + resume" parent="CharacterBody2D" index="5" unique_id=1052802813 instance=ExtResource("6_hcgii")]
+[node name="life" parent="CharacterBody2D" index="5" unique_id=1151023518 instance=ExtResource("5_t0wxm")]
+
+[node name="pause + resume" parent="CharacterBody2D" index="6" unique_id=1052802813 instance=ExtResource("6_hcgii")]
 
 [node name="spawner" type="Marker2D" parent="." index="5" unique_id=1094727501]
 position = Vector2(67, -15)
@@ -76,7 +84,7 @@ position = Vector2(3303, -145)
 position = Vector2(3873, -193)
 
 [node name="coine7" parent="." index="16" unique_id=2126600983 instance=ExtResource("6_551ur")]
-position = Vector2(5242, -81)
+position = Vector2(4552, -193)
 
 [node name="Area2D5" parent="." index="17" unique_id=720430121 instance=ExtResource("10_t0wxm")]
 position = Vector2(1068, 349)
@@ -87,10 +95,10 @@ position = Vector2(5682, 348)
 [node name="hole_trans" parent="." index="19" unique_id=1752646725 instance=ExtResource("11_hcgii")]
 position = Vector2(6488, 128)
 
-[node name="Untitled12232026044606" type="Sprite2D" parent="." index="20" unique_id=1400370863]
+[node name="enter" type="Sprite2D" parent="." index="20" unique_id=1400370863]
 position = Vector2(6487.0005, 58)
 scale = Vector2(1.4375, 1.5625)
 texture = ExtResource("12_d033p")
 
 [node name="Node2D" parent="." index="21" unique_id=1888167898 instance=ExtResource("13_mnn1f")]
-position = Vector2(5132, -164)
+position = Vector2(5123, -95)

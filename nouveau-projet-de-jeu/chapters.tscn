@@ -7,13 +7,19 @@
 [ext_resource type="Script" uid="uid://b5yhrqatesgig" path="res://chapter1.gd" id="4_v8382"]
 [ext_resource type="Texture2D" uid="uid://d1bw18x5l40lj" path="res://new folder/Untitled 12-23-2026 08-28-52.png" id="6_625nm"]
 [ext_resource type="PackedScene" uid="uid://swtwxryg5el2" path="res://map.tscn" id="7_625nm"]
+[ext_resource type="Texture2D" uid="uid://ixbunpaoefsc" path="res://new folder/Untitled 12-23-2026 07-04-40.png" id="7_x4dpm"]
 [ext_resource type="Texture2D" uid="uid://c8345boa5guv2" path="res://new folder/Untitled 12-18-2026 02-53-31.png" id="8_le632"]
+[ext_resource type="Texture2D" uid="uid://xv2yoe7cen0s" path="res://new folder/Untitled 12-23-2026 07-04-42.png" id="8_o4og0"]
+[ext_resource type="Texture2D" uid="uid://ddrhwpfw446bh" path="res://new folder/Untitled 12-23-2026 07-04-54.png" id="9_7dwsg"]
 [ext_resource type="Texture2D" uid="uid://bgpmwcaa4qa70" path="res://new folder/Untitled 12-19-2026 02-53-31.png" id="9_w5qjs"]
 [ext_resource type="Script" uid="uid://d1fk5ctlh8we4" path="res://chap1play.gd" id="10_w5qjs"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_st5pi"]
 font_size = 32
 font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_3dmrk"]
+font_color = Color(1, 0, 0, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_625nm"]
 font_size = 32
@@ -46,18 +52,6 @@ offset_right = 1127.0
 offset_bottom = 633.0
 texture = ExtResource("6_625nm")
 
-[node name="TextureButton" type="TextureButton" parent="." unique_id=1540202551]
-layout_mode = 0
-offset_left = 100.0
-offset_top = 154.0
-offset_right = 164.0
-offset_bottom = 186.0
-scale = Vector2(3, 3)
-texture_normal = ExtResource("1_wal1m")
-texture_pressed = ExtResource("3_wen86")
-texture_hover = ExtResource("3_st5pi")
-script = ExtResource("4_v8382")
-
 [node name="Label" type="Label" parent="." unique_id=398788928]
 layout_mode = 0
 offset_left = 172.0
@@ -67,10 +61,43 @@ offset_bottom = 99.0
 text = "choose chapter "
 label_settings = SubResource("LabelSettings_st5pi")
 
+[node name="Label2" type="Label" parent="." unique_id=108732328]
+layout_mode = 0
+offset_left = 123.0
+offset_top = 320.0
+offset_right = 213.0
+offset_bottom = 343.0
+text = "unavailable"
+label_settings = SubResource("LabelSettings_3dmrk")
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1540202551]
+layout_mode = 0
+offset_left = 90.0
+offset_top = 146.0
+offset_right = 154.0
+offset_bottom = 178.0
+scale = Vector2(3, 3)
+texture_normal = ExtResource("1_wal1m")
+texture_pressed = ExtResource("3_wen86")
+texture_hover = ExtResource("3_st5pi")
+script = ExtResource("4_v8382")
+
+[node name="TextureButton2" type="TextureButton" parent="." unique_id=989206812]
+layout_mode = 0
+offset_left = 86.0
+offset_top = 244.0
+offset_right = 150.0
+offset_bottom = 276.0
+scale = Vector2(3, 3)
+texture_normal = ExtResource("7_x4dpm")
+texture_pressed = ExtResource("8_o4og0")
+texture_hover = ExtResource("9_7dwsg")
+
 [node name="chapter1" type="Control" parent="." unique_id=2057552579]
 anchors_preset = 0
+offset_top = -2.0
 offset_right = 40.0
-offset_bottom = 40.0
+offset_bottom = 38.0
 
 [node name="TextureRect3" type="TextureRect" parent="chapter1" unique_id=1639248444]
 layout_mode = 0
@@ -110,4 +137,5 @@ texture_hover = ExtResource("9_w5qjs")
 script = ExtResource("10_w5qjs")
 
 [connection signal="pressed" from="TextureButton" to="TextureButton" method="_on_pressed"]
+[connection signal="pressed" from="TextureButton2" to="TextureButton" method="_on_texture_button_2_pressed"]
 [connection signal="pressed" from="chapter1/TextureButton" to="chapter1/TextureButton" method="_on_pressed"]

@@ -10,20 +10,18 @@
 [ext_resource type="Texture2D" uid="uid://85barm1cb3o2" path="res://new folder/Untitled 12-16-2026 04-52-03.png" id="8_p0nl4"]
 [ext_resource type="Texture2D" uid="uid://d4jp8eahf88xi" path="res://new folder/Untitled 12-23-2026 12-45-43.png" id="9_da165"]
 
-[sub_resource type="SystemFont" id="SystemFont_hwiky"]
-
-[sub_resource type="FontVariation" id="FontVariation_r8ukj"]
-base_font = SubResource("SystemFont_hwiky")
-
 [sub_resource type="LabelSettings" id="LabelSettings_g38d0"]
-font = SubResource("FontVariation_r8ukj")
-font_size = 56
-font_color = Color(0, 0, 0, 1)
+font_size = 32
+font_color = Color(0.5058824, 0, 0, 1)
 stacked_outline_count = 1
 
 [sub_resource type="LabelSettings" id="LabelSettings_pob1m"]
-font_size = 56
-font_color = Color(0.32156864, 0, 0, 1)
+font_size = 32
+font_color = Color(0, 0, 0, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_gophc"]
+font_size = 48
+font_color = Color(0, 0, 0, 1)
 
 [sub_resource type="LabelSettings" id="LabelSettings_3x3nl"]
 font_size = 8
@@ -72,21 +70,30 @@ script = ExtResource("2_qn1rc")
 
 [node name="Label" type="Label" parent="." unique_id=1115696814]
 layout_mode = 0
-offset_left = -183.0
-offset_top = -98.0
-offset_right = 65.0
-offset_bottom = -10.0
-text = "Parkour"
+offset_left = -129.0
+offset_top = -109.0
+offset_right = -21.0
+offset_bottom = -32.0
+text = "RED"
 label_settings = SubResource("LabelSettings_g38d0")
 
 [node name="Label2" type="Label" parent="." unique_id=60048199]
 layout_mode = 0
-offset_left = 39.0
-offset_top = -97.0
-offset_right = 197.0
-offset_bottom = -9.0
-text = "Cube"
+offset_left = -66.0
+offset_top = -110.0
+offset_right = 92.0
+offset_bottom = -22.0
+text = "CUBE"
 label_settings = SubResource("LabelSettings_pob1m")
+
+[node name="Label3" type="Label" parent="." unique_id=2071109503]
+layout_mode = 0
+offset_left = -130.0
+offset_top = -84.0
+offset_right = 113.0
+offset_bottom = -17.0
+text = "Adventure"
+label_settings = SubResource("LabelSettings_gophc")
 
 [node name="version" type="Label" parent="." unique_id=1497388428]
 layout_mode = 0
@@ -94,7 +101,7 @@ offset_left = 164.0
 offset_top = 96.0
 offset_right = 213.0
 offset_bottom = 119.0
-text = "v Beta"
+text = "v 1.0"
 label_settings = SubResource("LabelSettings_3x3nl")
 
 [node name="cube" type="Sprite2D" parent="." unique_id=1637975834]
